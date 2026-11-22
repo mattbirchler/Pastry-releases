@@ -6,6 +6,20 @@
         <description>Updates for Pastry</description>
         <language>en</language>
         <item>
+            <title>Pastry 1.0.1</title>
+            <pubDate>Sun, 22 Nov 2026 13:57:48 GMT</pubDate>
+            <sparkle:version>24</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+<h3>Pastry 1.0.1</h3>
+<p>iCloud sync is now free.</p>
+<ul><li><strong>Sync without buying anything.</strong> Your history and collections sync between your Macs and the free iPhone app whether or not you have unlocked Pastry. Turn it on in Settings, iCloud.</li><li><strong>If you turned sync on before unlocking,</strong> it starts by itself after this update and sends your history to your own iCloud account, end-to-end encrypted. You can turn it off in Settings, iCloud.</li><li>The unlock is still a one-time purchase for your full history on the Mac, collections and the paste stack.</li></ul>
+            ]]></description>
+            <enclosure url="https://github.com/mattbirchler/Pastry-releases/releases/download/v1.0.1-24/Pastry-1.0.1-24.zip" type="application/octet-stream" sparkle:edSignature="jbv/L/di1H9BepnnjJ6O9xePKkQbQlZSZvQ1LGpWtRrJgEFUbZfIfWcEpDojQ/JhOF8lRhB6TSzgxRgPoZCCDQ==" length="5891416"/>
+        </item>
+        <item>
             <title>Pastry 1.0</title>
             <pubDate>Mon, 09 Nov 2026 01:56:01 GMT</pubDate>
             <sparkle:version>23</sparkle:version>
