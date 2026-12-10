@@ -6,6 +6,20 @@
         <description>Updates for Pastry</description>
         <language>en</language>
         <item>
+            <title>Pastry 1.0.2</title>
+            <pubDate>Thu, 10 Dec 2026 13:41:59 GMT</pubDate>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+<h3>Pastry 1.0.2</h3>
+<p>A bigger Quick Look preview with zoom, plus animated GIF support.</p>
+<ul><li><strong>Pop-out Quick Look window.</strong> Pressing Space (or Command-Y while searching) now opens the preview in its own large window over the panel instead of swapping out the list. Large screenshots expand to use your screen, text and file lists size to fit, and arrow keys keep moving through your history while the preview follows along.</li><li><strong>Zoom into images.</strong> Pinch on the trackpad or double-click an image in Quick Look to zoom in on fine details and pan around.</li><li><strong>Animated GIFs stay animated.</strong> Copying a GIF now keeps its animation intact and pastes it back as an animated GIF instead of a still image.</li><li><strong>Clearer preview shortcut while searching.</strong> Once you start typing in search, the footer and Command-K menu show Command-Y in place of Space for Preview.</li><li><strong>Updated Accessibility setup.</strong> The Accessibility helper now registers Pastry with macOS first and walks through turning it on in System Settings.</li></ul>
+            ]]></description>
+            <enclosure url="https://github.com/mattbirchler/Pastry-releases/releases/download/v1.0.2-25/Pastry-1.0.2-25.zip" type="application/octet-stream" sparkle:edSignature="0VCcCXYICKQSww6KEt/GWni0V7MoJ8o+4of6s1GJkTUMX4B/+XZ/GPwjrYPRlvlZL3wqfRDf0iiwS0jMIoLgBA==" length="5922841"/>
+        </item>
+        <item>
             <title>Pastry 1.0.1</title>
             <pubDate>Sun, 22 Nov 2026 13:57:48 GMT</pubDate>
             <sparkle:version>24</sparkle:version>
